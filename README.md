@@ -47,6 +47,7 @@ Full SQL in `/sql/build_schema.sql`.
 Built in Tableau Public, with an interactive filter action: clicking any department bar filters the total sales KPI and trend line to just that department.
 
 [**→ View the live interactive dashboard**](https://public.tableau.com/app/profile/riya.shirsat3521/viz/Dunnhumby_Sales_Analytics/ExecutiveOverview)
+[ **Customer Segmentation dashboard:**](https://public.tableau.com/app/profile/riya.shirsat3521/viz/Dunnhumby_Sales_Analytics/CustomerSegmentation)
 
 ## 8. Insights
 
@@ -64,6 +65,22 @@ Built in Tableau Public, with an interactive filter action: clicking any departm
 | At Risk | 155 | 6.2% |
 
 - The **"At Risk" segment (155 households)** is small but high-value — these are households with historically high frequency and spend whose most recent purchase has drifted further out than the "Champions" threshold. They represent an outsized retention opportunity relative to their size.
+
+
+Revenue concentration by segment reveals an imbalance headcount alone doesn't show:
+
+| Segment | Households | % of Base | Revenue | % of Revenue | Avg. Revenue/Household |
+|---|---|---|---|---|---|
+| Champions | 543 | 21.7% | $3,218,186 | 48.6% | $5,926 |
+| Loyal Customers | 632 | 25.3% | $1,701,091 | 25.7% | $2,692 |
+| Developing | 527 | 21.1% | $701,553 | 10.6% | $1,331 |
+| At Risk | 155 | 6.2% | $538,206 | 8.1% | $3,472 |
+| Lost | 643 | 25.7% | $457,464 | 6.9% | $711 |
+
+Champions are just 21.7% of households but drive 48.6% of total revenue — nearly half the business rests on roughly 1 in 5 customers.
+At Risk households average $3,472 in historical spend — higher than Loyal Customers ($2,692) — confirming this segment isn't just "smaller," it's genuinely high-value and worth prioritizing for retention over the much larger but low-value Lost segment.
+Lost is the single largest segment by headcount (643, 25.7% of the base) but contributes only 6.9% of revenue — reinforcing that broad reactivation campaigns aimed at this group would have limited ROI compared to focused retention on At Risk.
+The Frequency-vs-Monetary scatter shows Champions (green) clustering in the upper-right as expected, with several standout outliers spending $25K–$36K individually — worth flagging as either genuine VIP households or a data quality check (e.g., a business account misclassified as a single household).
 
 ## 9. Recommendations
 

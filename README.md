@@ -47,7 +47,7 @@ Full SQL in `/sql/build_schema.sql`.
 Built in Tableau Public, with an interactive filter action: clicking any department bar filters the total sales KPI and trend line to just that department.
 
 [**→ View the live interactive dashboard**](https://public.tableau.com/app/profile/riya.shirsat3521/viz/Dunnhumby_Sales_Analytics/ExecutiveOverview)
-[ **Customer Segmentation dashboard:**](https://public.tableau.com/app/profile/riya.shirsat3521/viz/Dunnhumby_Sales_Analytics/CustomerSegmentation)
+[ **Customer Segmentation dashboard**](https://public.tableau.com/app/profile/riya.shirsat3521/viz/Dunnhumby_Sales_Analytics/CustomerSegmentation)
 
 ## 8. Insights
 

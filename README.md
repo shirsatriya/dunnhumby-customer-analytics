@@ -94,9 +94,18 @@ If even 20% of the 155 "At Risk" households (≈31 households) can be retained t
 
 ---
 
+## Snowflake (cloud warehouse)
+
+Loaded the star schema (fact_transactions + three dimension tables) into Snowflake and rebuilt two analyses in SQL:
+
+- **Net sales by department and household income** — a three-table join (`snowflake/02_sales_by_department_income.sql`)
+- **Household spend ranking** — `RANK()` and a window-function share of total sales (`snowflake/03_household_spend_rank.sql`)
+
+Load steps and a table fix are recorded in `snowflake/01_load_and_fix_tables.sql`. Some department/income groups show negative net sales because of returns and discount adjustments in the source data.
+
 ## Tech Stack
 
-Python (pandas) → SQLite (SQL data modeling) → Tableau Public (dashboard + RFM analysis)
+Python (pandas) → SQLite and Snowflake (SQL data modeling) → Tableau Public (dashboard + RFM analysis)
 
 ## Repository Structure
 
@@ -107,6 +116,10 @@ dunnhumby-customer-analytics/
 │   └── 01_cleaning.ipynb
 ├── sql/
 │   └── build_schema.sql
+├── snowflake/
+│   ├── 01_load_and_fix_tables.sql
+│   ├── 02_sales_by_department_income.sql
+│   └── 03_household_spend_rank.sql
 └── dashboard/
     └── screenshots/
 ```
